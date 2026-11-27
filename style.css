@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #4b4242ec;
+  color: #0db03e;
+}
+
+.dashboard {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+select, input, button {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #1455a4;
+  font-size: 14px;
+}
+
+button {
+  background: #e9eaee;
+  color: #2c37d1;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d81d7e;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card, .form-panel, .table-panel {
+  background: #151515;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(236, 236, 231, 0.722);
+}
+
+.card p {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 8px 0 0;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #eaeff0e9;
+}
+
+.badge- {
+  background: #e1e7e3;
+  color: #0a090a;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.badge-failed {
+  background: #e02d2d;
+  color: #151514ec;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.delete-btn {
+  background: #efeaea;
+  padding: 6px 10px;
+}

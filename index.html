@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Attendance & Marks Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <header>
+      <h1>Student Performance Dashboard</h1>
+      <select id="statusFilter" onchange="renderDashboard()">
+        <option value="ALL">All Students</option>
+        <option value="GOOD">Good Standing (≥75% Att. & ≥50% Marks)</option>
+        <option value="AT_RISK">At Risk</option>
+      </select>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Students</h3>
+        <p id="totalStudents">10</p>
+      </div>
+      <div class="card">
+        <h3>Avg. Attendance</h3>
+        <p id="avgAttendance">75%</p>
+      </div>
+      <div class="card">
+        <h3>Avg. Marks</h3>
+        <p id="avgMarks">50%</p>
+      </div>
+    </section>
+
+    <section class="form-panel">
+      <h2>Add / Update Student</h2>
+      <form id="studentForm">
+        <input type="text" id="studentName" placeholder="Student Name" required />
+        <input type="number" id="classesAttended" placeholder="Classes Attended" min="0" required />
+        <input type="number" id="totalClasses" placeholder="Total Classes" min="1" required />
+        <input type="number" id="marksObtained" placeholder="Marks Obtained" min="0" required />
+        <input type="number" id="maxMarks" placeholder="Max Marks" min="1" required />
+        <button type="submit">Save Record</button>
+      </form>
+    </section>
+
+    <section class="table-panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Attendance</th>
+            <th>Marks</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="studentTableBody"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
